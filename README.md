@@ -1,3 +1,5 @@
+**Quest users:** [Emergency native test patch r105 and installation instructions](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-quest-native.2). After applying its folder, **Install / update reviewed package in the launcher** to activate the new DLL. Quest headset confirmation remains pending; the original Beta 1 download below is unchanged.
+
 **[Download Public Beta 1 (Windows64 ZIP)](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1/Bulletstorm-Full-Clip-Reloaded-VR-v0.1.0-beta.1-win64.zip)** · [Release notes](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1) · [Known issues](KNOWN-ISSUES.md) · [Controls](CONTROLS.md)
 
 # Bulletstorm: Full Clip Reloaded VR — Public Beta 1
