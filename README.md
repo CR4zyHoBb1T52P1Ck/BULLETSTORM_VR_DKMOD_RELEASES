@@ -1,3 +1,11 @@
+**Latest incremental update: [Early-campaign ammo HUD fix — r112-r3](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-early-campaign.2).** Index owner-tested: the native gun-mounted ammo counter is back in the early campaign. Existing settings and calibration are preserved.
+
+**New installation:** extract the [complete Beta 1 launcher](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1), then apply the latest incremental update. **Existing installation:** apply the patch and finish INSTALL / SETUP → Check package/installation → Install/update reviewed package. Updating the launcher alone does not replace the game DLL.
+
+**Next development targets:** VRIK joint/body alignment and calibration polish; per-eye DLSS prerequisites and integration; optimization/performance; and separate qualification of Echoes, Ultimate Echoes, Overkill, Duke Nukem content and Anarchy. DLSS/foveated rendering are not enabled. Quest and Steam Frame hardware acceptance remain pending volunteer testing.
+
+---
+
 **Quest users:** [Emergency native test patch r105 and installation instructions](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-quest-native.2). After applying its folder, **Install / update reviewed package in the launcher** to activate the new DLL. Quest headset confirmation remains pending; the original Beta 1 download below is unchanged.
 
 **[Download Public Beta 1 (Windows64 ZIP)](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1/Bulletstorm-Full-Clip-Reloaded-VR-v0.1.0-beta.1-win64.zip)** · [Release notes](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1) · [Known issues](KNOWN-ISSUES.md) · [Controls](CONTROLS.md)
@@ -6,7 +14,7 @@
 
 An unofficial PCVR conversion for **Bulletstorm: Full Clip Edition on Steam (Windows x64)** by DevDoesDevThings.
 
-The campaign has been cleared in owner-led Index playtesting. Tracked weapons, physical manual reloads, two-handed handling, weapon handoffs, the arsenal wheel, motion leash/Thumper, native-art anchored HUD and spatial menus are included. This is a public beta: see **KNOWN-ISSUES.md**, especially the Ulysses turret motion-control test still pending.
+The campaign has been cleared in owner-led Index playtesting. Tracked weapons, physical manual reloads, two-handed handling, weapon handoffs, the arsenal wheel, motion leash/Thumper, native-art anchored HUD and spatial menus are included. This is a public beta: see **KNOWN-ISSUES.md** for current qualification and polish work.
 
 ## Install
 
