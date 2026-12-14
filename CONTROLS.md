@@ -28,3 +28,7 @@ Manual reload is on by default. Grab ammo from the chest pouch, interact with th
 ## Recovery and captures
 
 F5 retries VR; F6 recenters; F8 records diagnostics; F10 returns flat. Quit or Alt+F4 ends the game. Closing the launcher never ends the game. Use the flat/menu fallback or a gamepad for a still-unqualified progression input and include an F8 report.
+
+## Physical charge interactions — Mk2
+
+Default-on for new profiles and optional globally/per weapon. For Carbine and Flail, hold support grip, enter the fitted switch with trigger released, then squeeze. Right-held gun uses left support trigger; left-held gun uses right support trigger. Grip may begin outside the zone. Held-trigger entry needs neutral release before arming. Y remains available. Other weapons use fresh grip in a fitted sphere/box followed by a deliberate configured stroke. See PHYSICAL-CHARGE-MK2.md for the seven-weapon defaults and tuning. Setup guides hide with the menu and are off in the final preset.
