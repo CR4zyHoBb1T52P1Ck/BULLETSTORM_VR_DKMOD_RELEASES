@@ -1,57 +1,37 @@
-**Latest complete download: [Weapon Interaction Mk2 — r128-r2](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-weapon-interaction-mk2).** Includes the portable launcher, Python runtime, final seven-weapon physical reload/charge defaults and setup guide. No older beta or patch chain is required. Existing settings/calibration are retained. Read the release instructions before updating.
+**[Download complete Mk2 for Windows x64](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1-weapon-interaction-mk2/Bulletstorm-VR-Weapon-Interaction-Mk2-r128-r2.zip)** · [Release notes](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-weapon-interaction-mk2) · [Controls](CONTROLS.md) · [Known issues](KNOWN-ISSUES.md)
 
----
+# Bulletstorm: Full Clip Reloaded VR — Mk2
 
-**Latest incremental update: [Early-campaign ammo HUD fix — r112-r3](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-early-campaign.2).** Index owner-tested: the native gun-mounted ammo counter is back in the early campaign. Existing settings and calibration are preserved.
+Weapon Interaction Technical Expansion - Physical Reload Engine Chargedshot Update Mk2
 
-**New installation:** extract the [complete Beta 1 launcher](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1), then apply the latest incremental update. **Existing installation:** apply the patch and finish INSTALL / SETUP → Check package/installation → Install/update reviewed package. Updating the launcher alone does not replace the game DLL.
+Physical manual reloads and fitted charge interactions across all seven campaign weapons, tested by the owner on Valve Index in both hands, with setup guides on and off. This is a PCVR mod for the Windows Steam version of Bulletstorm: Full Clip Edition. You must own and install the game; this download contains only the mod, launcher and its dependencies.
 
-**Next development targets:** VRIK joint/body alignment and calibration polish; per-eye DLSS prerequisites and integration; optimization/performance; and separate qualification of Echoes, Ultimate Echoes, Overkill, Duke Nukem content and Anarchy. DLSS/foveated rendering are not enabled. Quest and Steam Frame hardware acceptance remain pending volunteer testing.
+## Install — complete package
 
----
+1. Extract the **entire ZIP** to a writable folder. Keep Start-Bulletstorm-VR.cmd, BulletstormVRLauncher.exe, package, tools, assets and runtime together. Python is bundled; no separate Python install is needed.
+2. Start **Start-Bulletstorm-VR.cmd**, choose **INSTALL / SETUP**, and browse to your actual Bulletstorm: Full Clip Edition game folder.
+3. Select this download's **package/manifest.json**. Press **CHECK PACKAGE / INSTALLATION**, review the r128-r2 candidate, then **INSTALL / UPDATE REVIEWED PACKAGE**. Opening the launcher or selecting a package does not install the game DLL.
+4. Under **PLAY**, select your controller profile. Connect the headset through your active PC OpenXR runtime before Play. Use SteamVR or a compatible OpenXR PC connection; Quest/Steam Frame hardware qualification remains pending. This is not a standalone APK.
+5. Calibrate/recenter in game. Use the in-game menu for reload, gesture, comfort, HUD and input preferences. Close the game yourself before installing any update; there is no session timer or automatic shutdown.
 
-**Quest users:** [Emergency native test patch r105 and installation instructions](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-quest-native.2). After applying its folder, **Install / update reviewed package in the launcher** to activate the new DLL. Quest headset confirmation remains pending; the original Beta 1 download below is unchanged.
+## Existing installations and settings
 
-**[Download Public Beta 1 (Windows64 ZIP)](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1/Bulletstorm-Full-Clip-Reloaded-VR-v0.1.0-beta.1-win64.zip)** · [Release notes](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1) · [Known issues](KNOWN-ISSUES.md) · [Controls](CONTROLS.md)
+Keep your existing launcher folder and runtime profiles. You can select the new **package/manifest.json** in the existing launcher for the reviewed DLL update. To use this updated launcher while retaining settings, close the launcher yourself and extract this release into the existing launcher folder. The ZIP contains runtime/python dependencies, not runtime/index, runtime/quest or runtime/frame personal profiles. Back up the folder first, keep the prior release ZIP and retain launcher-state/backups.
 
-# Bulletstorm: Full Clip Reloaded VR — Public Beta 1
+Existing preferences/calibration are retained. New device profiles use the tuned Mk2 defaults: physical charges enabled, setup guides hidden, manual reloads and toggle crouch enabled. Existing profiles retain their own choices; enable and fit physical interactions in the menu if previously unconfigured. Use the supplied physical-charge guide and charge-only preset files for reference. Do not replace a complete personal INI with a preset fragment.
 
-An unofficial PCVR conversion for **Bulletstorm: Full Clip Edition on Steam (Windows x64)** by DevDoesDevThings.
+## Controls and choice
 
-The campaign has been cleared in owner-led Index playtesting. Tracked weapons, physical manual reloads, two-handed handling, weapon handoffs, the arsenal wheel, motion leash/Thumper, native-art anchored HUD and spatial menus are included. This is a public beta: see **KNOWN-ISSUES.md** for current qualification and polish work.
+See **CONTROLS.md** and **PHYSICAL-CHARGE-MK2.md**. Carbine and Flail switch interactions: hold support grip, touch the fitted switch with trigger released, then squeeze. Grip may start outside the zone. Other weapons use their fitted grip/stroke gestures. Each interaction is adjustable or optional; Y remains available. Manual reload and physical charge choices are separate.
 
-## Install
+Sphere or oriented-box grab zones can be placed, resized and tuned with setup visualizers. Guides disappear with the menu and are hidden by default in this final preset. The launcher has controller/runtime selection, settings, update checking, diagnostics and appearance controls.
 
-1. Own and install **Bulletstorm: Full Clip Edition** through Steam. This mod does not include the game. Other editions/builds are not qualified; the installer checks the supported game executable.
-2. Download the Windows64 ZIP from the public release page. **Extract the whole ZIP** to a writable folder. Keep all subfolders together; do not run inside the ZIP or copy only the launcher. The included Python runtime needs no separate installation.
-3. Start your PC OpenXR runtime and connect the headset. Index is the campaign-tested device. Quest Touch and Steam Frame PCVR profiles are included but are not hardware-qualified in this release. This is not standalone headset support.
-4. Open **Start-Bulletstorm-VR.cmd**. In **INSTALL / SETUP**, browse to `StormGame-Win64-Shipping.exe` in the game's `Binaries/Win64` folder. The included mod package is selected automatically.
-5. Close Bulletstorm yourself. Choose **CHECK PACKAGE / INSTALLATION**, review the folders/action, then **INSTALL / UPDATE REVIEWED PACKAGE**. Unknown DXGI proxies are not overwritten. Existing supported mod settings/calibration are retained, with the prior DLL/receipt kept on update.
-6. Create a profile for your controller if the launcher offers it. On **PLAY**, select the controller and **Launch in VR, including menus**, then Play. Steam owns game startup. Closing the launcher leaves the game running.
+## Diagnostics and rollback
 
-Requires Windows10/11 x64, .NET Framework/WPF, Steam Full Clip Edition, and a PC OpenXR runtime/headset. Most Windows10/11 installations include .NET Framework; use Microsoft's official installer if Windows reports it missing. A tracked motion controller and SteamVR/OpenXR setup are required for the intended experience.
+F8 captures diagnostics during a failure; F5 retries VR, F6 recenters and F10 returns flat. Diagnostics stay local until you choose to share them. Include your headset/runtime, build, weapon/hand/action, exact context and video time. Review exported logs for private paths before uploading; never upload game files or credentials.
 
-## Start playing
+A reviewed native update retains the previous DLL and receipt under the game's Binaries/Win64/BulletstormVR/disabled-builds. Unknown modified proxies are refused. Restore a verified earlier package through the same reviewed install flow. Keep personal runtime profiles and backups; closing the launcher does not close the game.
 
-- Press A to continue compatible startup/loading prompts. **F6** or both thumbstick clicks recenters. **F8** captures diagnostics; **F10** returns flat; **F5** retries VR.
-- See **CONTROLS.md** for Index mappings and manual reloads. **Quick Access** in the floating mod menu exposes common gameplay controls; fine weapon/hand/body and HUD placement stay in the headset.
-- Manual reload is enabled by default. You can enable native/automatic reload behavior in the in-game reload controls if preferred. Release triggers after entering a weapon/context or handing a weapon over, then fire.
-- The launcher **CUSTOMIZE** page controls artwork, separate left-menu/content panel opacity and staged launch settings. Choose **Save launcher preferences** to keep appearance changes. The mod menu has the detailed live controls.
+See **KNOWN-ISSUES.md** for remaining polish and hardware qualification. Per-eye DLSS and experimental live physics/melee/leash-to-dual-wield are in development and are not enabled here. FSR1/bicubic spatial rendering remains available. No measured FPS gain or universal headset acceptance is claimed.
 
-## Updating and rollback
-
-Keep the extracted release folder: it stores your per-device profiles, calibration, launcher preferences and logs. Keep a backup before moving it. For an update, select the new release's `package/manifest.json` in the existing launcher and use Check → Install / update. Do not overwrite existing runtime profile folders with another user's files. Do not delete the game-side `BulletstormVR` directory while it contains your receipt/backups.
-
-A supported DLL update retains the prior DLL and receipt in `Binaries/Win64/BulletstormVR/disabled-builds`. The launcher deliberately refuses unknown proxies/SDK changes. To return to flatscreen temporarily, use F10 or the flat startup option. If you need to disable the mod entirely, close the game and move only this mod's `Binaries/Win64/dxgi.dll` out of that directory; retain settings and backups. Do not remove another mod's files. Restore a verified older version using its package and the same reviewed update flow.
-
-## Reports and support
-
-Press F8 during a failure. In **DIAGNOSTICS**, preview the summary, choose which logs/captures/configurations to include, and export a local report. Review it before posting; raw reports may contain local paths. Nothing uploads automatically. Include the beta/build, headset/controller, game location/context, expected/actual behavior and a video if available. Never include saves, retail game files, account credentials or private media in a report.
-
-Public downloads/issues: https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES
-Projects: https://github.com/CR4zyHoBb1T52P1Ck
-Portal VR: https://github.com/CR4zyHoBb1T52P1Ck/PORTAL_STEAM_FRAME_STANDALONE_VR/releases
-CTR VR: https://github.com/CR4zyHoBb1T52P1Ck/CRASH_TEAM_RACING_MOD
-Support: https://ko-fi.com/devdoesdevthings
-
-Native r104 DLL SHA256: `71b389d6e30d9c9a04ae9323c5c433714ea88bc499cc157048402816ca97ba60`. The outer release manifest/checksum list identifies all included files. No game EXE, retail packages, game audio/video, private captures, personal profiles or game PDB are included.
+Public release: https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-weapon-interaction-mk2
