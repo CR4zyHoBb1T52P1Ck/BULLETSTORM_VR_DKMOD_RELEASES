@@ -1,3 +1,7 @@
+**Latest complete download: [Weapon Interaction Mk2 — r128-r2](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-weapon-interaction-mk2).** Includes the portable launcher, Python runtime, final seven-weapon physical reload/charge defaults and setup guide. No older beta or patch chain is required. Existing settings/calibration are retained. Read the release instructions before updating.
+
+---
+
 **Latest incremental update: [Early-campaign ammo HUD fix — r112-r3](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-early-campaign.2).** Index owner-tested: the native gun-mounted ammo counter is back in the early campaign. Existing settings and calibration are preserved.
 
 **New installation:** extract the [complete Beta 1 launcher](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1), then apply the latest incremental update. **Existing installation:** apply the patch and finish INSTALL / SETUP → Check package/installation → Install/update reviewed package. Updating the launcher alone does not replace the game DLL.
