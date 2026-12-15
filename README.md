@@ -1,3 +1,5 @@
+**Latest complete download: [Mk2 installer folder recovery](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-installer-recovery.1).** Fixes missing runtime/index, runtime/quest and runtime/frame profiles during setup. Same accepted r128-r2 Mk2 gameplay; existing profiles/calibration retained. Download the complete corrected ZIP and follow its README.
+
 **[Download complete Mk2 for Windows x64](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1-weapon-interaction-mk2/Bulletstorm-VR-Weapon-Interaction-Mk2-r128-r2.zip)** · [Release notes](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-weapon-interaction-mk2) · [Controls](CONTROLS.md) · [Known issues](KNOWN-ISSUES.md)
 
 # Bulletstorm: Full Clip Reloaded VR — Mk2
