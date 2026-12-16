@@ -1,3 +1,5 @@
+**Latest complete download: [Menu-return recovery r187](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-menu-return-r187.1).** Targets retained hidden-menu classification and stereo return after native menu exit. Includes all r186 in-headset capture shortcuts and filtered recent menu transitions. Extract the complete ZIP and run INSTALL / SETUP; personal calibration is retained. Volunteer confirmation and Quest/VDXR hardware acceptance remain pending.
+
 ## Download
 
 **[Download the complete Windows PCVR package](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-controller-capture-r186.1)**
