@@ -1,4 +1,4 @@
-**Latest complete download: [Menu return recovery r191](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-menu-recovery-r191.1).** Volunteer prerelease for gameplay stuck on a floating panel. Back up your launcher folder and apply INSTALL / SETUP after extraction. Headset confirmation pending. [Previous r189](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-stability-r189.1).
+**Latest complete download: [Controller and menu recovery r194](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-controller-recovery-r194.1).** Optional prerelease for missed navigation and repeated inputs. Back up your launcher folder and apply INSTALL / SETUP after extraction. Headset confirmation pending. [Previous r191](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-menu-recovery-r191.1).
 
 ## Download
 
