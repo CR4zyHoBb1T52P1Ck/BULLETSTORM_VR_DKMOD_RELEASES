@@ -1,4 +1,4 @@
-**Latest complete download: [Menu-return recovery r187](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-menu-return-r187.1).** Targets retained hidden-menu classification and stereo return after native menu exit. Includes all r186 in-headset capture shortcuts and filtered recent menu transitions. Extract the complete ZIP and run INSTALL / SETUP; personal calibration is retained. Volunteer confirmation and Quest/VDXR hardware acceptance remain pending.
+**Latest complete download: [Launcher stability and guided recovery r189](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-stability-r189.1).** Includes the r187 game DLL. Back up your launcher folder and use INSTALL / SETUP after extracting the whole ZIP. For help, choose DIAGNOSTICS and create a support report. Steam Frame and Quest hardware confirmation remains pending.
 
 ## Download
 
