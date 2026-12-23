@@ -2,15 +2,19 @@
 
 ## Download
 
-**[Get the complete Windows PCVR installer — r201 (test build)](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-cable-recovery-r201.1)**
+**[Download the complete r221 Windows PCVR beta ZIP](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1-frame-prologue-r221.1/Bulletstorm-VR-Frame-Prologue-r221-r1.zip)** · [Release notes, setup and checksums](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-frame-prologue-r221.1)
 
-Under **Assets**, choose `Bulletstorm-VR-Cable-Recovery-r201-r1.zip`. Start here for both fresh installs and updates. You don’t need earlier builds or separate patches.
+Steam Frame uses PC streaming. This installer works for fresh installs and updates. Close the game and launcher, back up your launcher folder, extract the full ZIP and run **INSTALL / SETUP** as described [below](#install-or-update).
 
-This build targets controller prompts switching to mouse buttons during the prologue cable climb. Headset confirmation is pending, including Quest/VDXR and Steam Frame. This is a Windows PCVR package, not a standalone headset build.
-
-Before updating, close the game and launcher and back up your launcher folder. After extraction, run **INSTALL / SETUP** as described [below](#install-or-update).
+Developer testing on Steam Frame covered the prologue through saving Ishi and returning to Stygia. The Novak and barrel shoot prompts, cable climb, cutscene skips, physical reloads and menu transitions worked in that run. The updated profiles, gesture settings, weapon fits and body tracking aim to match Valve Index. Extended Frame campaign testing continues. Quest and VDXR still need confirmation.
 
 [Controls](CONTROLS.md) · [Known issues](KNOWN-ISSUES.md) · [Older installers for rollback](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases)
+
+## Left temple shortcut and Echo Dropkits
+
+- **Steam Frame** — In a skippable cutscene, bring the left controller beside your left temple, wait for the pulse and click the left thumbstick. Start with the stick released. The shortcut requests the game's View / Back action. Keep the controller clear of your headset. The menu button keeps its usual function.
+- **Valve Index** — Bring the left controller beside your left temple and press the left touchpad after the pulse. The default near-head action is **View / Back** (two overlapping rectangles). Check your temple shortcut settings if you changed the mapping.
+- **Echo Dropkit pods** — Connect using the leash when prompted. If the game asks for the two-rectangles button, it means **View / Back**. On Index, use the left-temple touchpad shortcut. On Frame, the temple click is limited to supported cinematic sequences. If a pod needs View / Back during normal gameplay, use a gamepad's View / Back button or the corresponding in-game keyboard prompt. Opening the VR settings menu won't satisfy that prompt.
 
 ## Mk2 weapon interactions
 
