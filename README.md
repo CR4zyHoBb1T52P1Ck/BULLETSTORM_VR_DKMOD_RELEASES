@@ -1,16 +1,18 @@
-**Latest complete download: [Prologue cable input r201](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-cable-recovery-r201.1).** Optional test build for controller prompts switching to mouse buttons during the cable climb. Back up your launcher folder and apply INSTALL / SETUP after extraction. Headset confirmation pending. [Previous r200](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-cable-recovery-r200.1).
+# Bulletstorm: Full Clip Reloaded VR
 
 ## Download
 
-**[Download the complete Windows PCVR package](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-controller-capture-r186.1)**
+**[Get the complete Windows PCVR installer — r201 (test build)](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-cable-recovery-r201.1)**
 
-Use the complete ZIP and follow the install or update instructions on the release page. No older package or patch chain is required. Quest/VDXR and Steam Frame hardware confirmation is still pending.
+Under **Assets**, choose `Bulletstorm-VR-Cable-Recovery-r201-r1.zip`. Start here for both fresh installs and updates. You don’t need earlier builds or separate patches.
 
-**[Current download](#download)** · [Mk2 gameplay release notes](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/tag/v0.1.0-beta.1-weapon-interaction-mk2) · [Controls](CONTROLS.md) · [Known issues](KNOWN-ISSUES.md)
+This build targets controller prompts switching to mouse buttons during the prologue cable climb. Headset confirmation is pending, including Quest/VDXR and Steam Frame. This is a Windows PCVR package, not a standalone headset build.
 
-# Bulletstorm: Full Clip Reloaded VR — Mk2
+Before updating, close the game and launcher and back up your launcher folder. After extraction, run **INSTALL / SETUP** as described [below](#install-or-update).
 
-Weapon Interaction Technical Expansion - Physical Reload Engine Chargedshot Update Mk2
+[Controls](CONTROLS.md) · [Known issues](KNOWN-ISSUES.md) · [Older installers for rollback](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases)
+
+## Mk2 weapon interactions
 
 Physical manual reloads and fitted charge interactions across all seven campaign weapons, tested by the owner on Valve Index in both hands, with setup guides on and off. This is a PCVR mod for the Windows Steam version of Bulletstorm: Full Clip Edition. You must own and install the game; this download contains only the mod, launcher and its dependencies.
 
