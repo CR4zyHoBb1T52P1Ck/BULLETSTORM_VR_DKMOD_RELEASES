@@ -15,7 +15,7 @@ Begin a fresh grip in the fitted zone, then perform the configured deliberate st
 | Weapon | Default interaction | Radius | Stroke setting |
 |---|---|---|---|
 | Carbine | Support grip + trigger at fitted switch | 19.5 cm | 5.5 cm |
-| Screamer | Fresh grip, then configured forward stroke | 19.5 cm | 4.0 cm |
+| Screamer | Fresh grip, then configured forward stroke | 20 cm | 4.0 cm |
 | Boneduster | Fresh grip, then configured forward stroke | 15.0 cm | 4.0 cm |
 | HeadHunter | Fresh grip, then configured forward stroke | 15.5 cm | 4.0 cm |
 | Flail | Support grip + trigger at fitted switch | 15.0 cm | 5.5 cm |
@@ -30,4 +30,4 @@ Reverse/repeat cancellation uses the existing native action when the native stat
 
 The owner’s final Index test passed across all seven weapons, both hands, with guides on and off. Other headsets need independent hardware qualification. If an interaction fails, report the weapon/hand/action, active profile/runtime, build and video time. Press F8 while the issue is visible. Check charge, fire, reload, two-hand aim and transfers after loading a checkpoint or respawning.
 
-Per-eye DLSS and experimental live physics are not enabled in this release. Rare Shotgun pose and tracked-arm presentation issues remain on the polish list.
+Rare Shotgun pose and tracked-arm presentation issues remain on the polish list.
