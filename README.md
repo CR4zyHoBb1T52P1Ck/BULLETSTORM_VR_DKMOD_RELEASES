@@ -1,5 +1,10 @@
 # Bulletstorm — Full Clip Reloaded VR
 
+> [!WARNING]
+> **Download only from the [official GitHub Releases page](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases).** The mod author reports that someone tried to redistribute their mods with malicious code added. Avoid mirrors, repacks and files sent in messages.
+>
+> If you downloaded a copy elsewhere, don’t run it. Download a fresh ZIP from the official release and compare its SHA-256 with the checksum published there before extracting it. If the values differ, stop and report it through [GitHub Issues](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/issues). Please don’t attach the suspect file.
+
 ## Download
 
 **[Download the complete r360 Windows PCVR beta ZIP](https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES/releases/download/v0.1.0-beta.1-gameplay-r360.1/Bulletstorm-VR-Gameplay-r360-r1.zip)**
